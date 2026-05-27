@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Lokai</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #565659;
+      --accent: #16C39A;
+      --border: #e1e4e8;
+      --code-bg: #f5f5f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0a0a;
+        --fg: #f2f2f2;
+        --muted: #a8a8a8;
+        --accent: #16C39A;
+        --border: #1a1a1a;
+        --code-bg: #141414;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    h1 { font-size: 32px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.5px; }
+    h2 { font-size: 22px; font-weight: 700; margin-top: 40px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    h3 { font-size: 18px; font-weight: 700; margin-top: 28px; }
+    p, li { color: var(--fg); }
+    .date { color: var(--muted); margin-bottom: 32px; font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code, .mono {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
+    th { background: var(--code-bg); }
+    strong { color: var(--fg); font-weight: 700; }
+    ul { padding-left: 24px; }
+    li { margin: 4px 0; }
+    .accent { color: var(--accent); }
+    hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Politique de confidentialité — <span class="accent">Lokai</span></h1>
+    <p class="date"><strong>Dernière mise à jour :</strong> 28 mai 2026</p>
+
+    <h2>1. Qui sommes-nous</h2>
+    <p>
+      Lokai est une application mobile Android (package <code>com.lokai.app</code>) éditée par
+      <strong>Lokai</strong>, joignable à l'adresse
+      <a href="mailto:lokai.services.contact@gmail.com">lokai.services.contact@gmail.com</a>.
+    </p>
+    <p>
+      Lokai est un assistant IA conversationnel qui s'exécute <strong>100% sur votre téléphone</strong> : aucun message, aucun document, aucune dictée vocale n'est envoyée à un serveur distant pour être traitée par l'IA. L'inférence est locale, le stockage est local.
+    </p>
+    <p>Cette politique explique ce que nous collectons malgré tout, pourquoi, et ce que vous pouvez faire à ce sujet.</p>
+
+    <h2>2. Données collectées</h2>
+
+    <h3>2.1 Données stockées <em>uniquement sur votre appareil</em></h3>
+    <p>Ces données ne quittent jamais votre téléphone et ne sont accessibles ni par nous, ni par un tiers :</p>
+    <ul>
+      <li><strong>Conversations</strong> que vous avez avec l'assistant.</li>
+      <li><strong>Documents</strong> que vous importez pour la fonction RAG.</li>
+      <li><strong>Mémoires longues</strong> que l'app extrait de vos discussions.</li>
+      <li><strong>Réglages</strong> (thème, persona, prompt système, etc.).</li>
+      <li><strong>Solde de points</strong> (économie locale pour l'usage gratuit / publicité).</li>
+      <li><strong>Modèles IA</strong> (.gguf) téléchargés depuis HuggingFace.</li>
+      <li><strong>Audio capté par le micro</strong> : traité par Whisper localement, jamais envoyé sur Internet. Aucun enregistrement n'est conservé après transcription.</li>
+    </ul>
+
+    <h3>2.2 Données échangées avec Google Sign-In (si vous vous connectez)</h3>
+    <p>Si — et seulement si — vous choisissez de vous connecter avec votre compte Google :</p>
+    <ul>
+      <li>Votre <strong>adresse e-mail</strong>, <strong>nom</strong> et <strong>photo de profil</strong> publique.</li>
+    </ul>
+    <p>Ces données sont stockées localement et utilisées uniquement pour afficher votre identité dans l'app. Nous n'envoyons rien à un serveur Lokai (il n'y en a pas). Vous pouvez vous déconnecter à tout moment depuis l'app.</p>
+
+    <h3>2.3 Données échangées avec Google AdMob (publicités à récompense)</h3>
+    <p>Lokai affiche des publicités à récompense (« reward ads ») optionnelles fournies par <strong>Google AdMob</strong>. Quand vous regardez une pub :</p>
+    <ul>
+      <li>Google AdMob collecte un <strong>identifiant publicitaire Android</strong> (Advertising ID), des informations techniques sur votre appareil et l'interaction avec la pub, conformément à la politique de Google AdMob : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+      <li>Vous pouvez réinitialiser ou supprimer votre Advertising ID dans <strong>Paramètres Android → Vie privée → Annonces</strong>.</li>
+      <li>Aucune publicité personnalisée n'est demandée (<code>requestNonPersonalizedAdsOnly: true</code>).</li>
+    </ul>
+
+    <h3>2.4 Données échangées avec HuggingFace (téléchargement initial)</h3>
+    <p>À la première installation, Lokai télécharge le modèle IA depuis <strong>HuggingFace.co</strong>. Aucune information personnelle ne transite ; uniquement une requête HTTPS GET du fichier <code>.gguf</code>. Voir la politique HuggingFace : <a href="https://huggingface.co/privacy">huggingface.co/privacy</a></p>
+
+    <h2>3. Permissions Android demandées</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Utilité</th></tr></thead>
+      <tbody>
+        <tr><td><code>INTERNET</code></td><td>Télécharger les modèles + servir les pubs</td></tr>
+        <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Détecter si vous êtes en ligne (gel des points hors-ligne)</td></tr>
+        <tr><td><code>RECORD_AUDIO</code></td><td>Dictée vocale via Whisper (traitement local)</td></tr>
+        <tr><td><code>CAMERA</code></td><td>(réservée pour usage futur, actuellement non utilisée)</td></tr>
+        <tr><td><code>VIBRATE</code></td><td>Retour haptique (boutons)</td></tr>
+        <tr><td><code>READ_EXTERNAL_STORAGE</code> (Android ≤12)</td><td>Importer des documents pour le RAG</td></tr>
+      </tbody>
+    </table>
+    <p>Vous pouvez révoquer chaque permission individuellement dans <strong>Paramètres Android → Apps → Lokai → Autorisations</strong>.</p>
+
+    <h2>4. Vos droits</h2>
+    <ul>
+      <li><strong>Accès / portabilité</strong> : toutes vos données sont déjà sur votre appareil. Vous pouvez les exporter ou copier vos messages.</li>
+      <li><strong>Effacement</strong> : désinstaller l'app supprime instantanément toutes vos données locales. Vous pouvez aussi effacer une conversation ou vider tout l'historique depuis <strong>Paramètres → Zone dangereuse</strong>.</li>
+      <li><strong>Opt-out publicités personnalisées</strong> : déjà désactivé par défaut côté Lokai. Pour l'effet système Android, voir 2.3.</li>
+      <li><strong>Compte Google</strong> : déconnexion possible depuis l'app à tout moment ; révocation totale depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>5. Enfants</h2>
+    <p>Lokai n'est pas conçu pour les enfants de moins de 13 ans et ne leur est pas spécifiquement adressé. Si vous êtes un parent ou tuteur et pensez qu'un mineur utilise l'app, contactez-nous.</p>
+
+    <h2>6. Modifications</h2>
+    <p>Cette politique peut être mise à jour. La date de dernière modification est en haut de la page.</p>
+
+    <h2>7. Contact</h2>
+    <p>Pour toute question : <a href="mailto:lokai.services.contact@gmail.com">lokai.services.contact@gmail.com</a>.</p>
+
+    <hr>
+    <p style="color: var(--muted); font-size: 13px; text-align: center;">
+      Lokai — IA locale, 100% hors-ligne. <code>com.lokai.app</code>
+    </p>
+  </main>
+</body>
+</html>
